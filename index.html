@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <title>Ticket Dashboard</title>
+  </head>
+  <body>
+    <section class="Dashboard">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="top-nav">
+          <div class="logo">
+            <img src="./Images/mark.svg" alt="logo" />
+          </div>
+          <div class="navlinks">
+            <i class="fa-solid fa-house"></i>
+          </div>
+          <div class="navlinks">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <div class="navlinks">
+            <i class="fa-solid fa-ticket"></i>
+          </div>
+          <div class="navlinks">
+            <i class="fa-solid fa-calendar"></i>
+          </div>
+          <div class="navlinks">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div class="navlinks">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+        </div>
+        <div class="bottom-nav">
+          <div class="navlinks">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+          <div class="navlinks">
+            <i class="fa-solid fa-bookmark"></i>
+          </div>
+        </div>
+      </div>
+      <!-- Main section -->
+      <div class="main">
+        <!--header  -->
+        <div class="header">
+          <div class="header-title">
+            <p>Dashboard</p>
+          </div>
+          <div class="header-icons">
+            <div class="icons">
+              <i class="fa-solid fa-message"></i>
+            </div>
+            <div class="icons">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="notification">
+              <i class="fa-solid fa-bell"></i>
+              <span class="badge">3</span>
+            </div>
+            <div class="user">
+              <img src="./Images/profile 6.avif" alt="User Image" />
+            </div>
+          </div>
+        </div>
+        <!-- Main body -->
+        <div class="main-body">
+          <!-- Main-Left -->
+          <div class="main-left">
+            <div class="left-title">
+              <h2>Updates to your tickets</h2>
+            </div>
+            <!-- Tickets Preview -->
+            <div class="tickets">
+              <div class="ticket-card">
+                <div class="card-title">
+                  <div class="image">
+                    <p>C</p>
+                  </div>
+                  <div class="customer">
+                    <p>Cristiano Ronaldo</p>
+                  </div>
+                </div>
+                <div class="card-contents">
+                  <p>
+                    The meeting has been rescheduled for tomorrow. Please
+                    update..
+                  </p>
+                  <p><span>Tuesday, 15:00pm WAT</span></p>
+                </div>
+              </div>
+
+              <div class="ticket-card">
+                <div class="card-title">
+                  <div class="image">
+                    <p>L</p>
+                  </div>
+                  <div class="customer">
+                    <p>Lionel Messi</p>
+                  </div>
+                </div>
+                <div class="card-contents">
+                  <p>
+                    Oga, update your system. This has gone on for too long...
+                  </p>
+                  <p><span>Tuesday, 16:00pm WAT</span></p>
+                </div>
+              </div>
+
+              <div class="ticket-card">
+                <div class="card-title">
+                  <div class="image">
+                    <p>E</p>
+                  </div>
+                  <div class="customer">
+                    <p>Eden Hazard</p>
+                  </div>
+                </div>
+                <div class="card-contents">
+                  <p>
+                    My package has arrived, Thank you. Kindly ignore my other
+                    messages..
+                  </p>
+                  <p><span>Tuesday, 15:00pm WAT</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Main-Right -->
+          <div class="main-right">
+            <div class="right-top">
+              <div class="top-title">
+                <div class="title-header">
+                  <h2>Ticket Statistics</h2>
+                </div>
+                <div class="title-text">
+                  <span class="green dot"></span>
+                  <p>Last 30 days</p>
+                </div>
+              </div>
+
+              <div class="ticket-cards">
+                <div class="cards">
+                  <div class="card-titles">
+                    <p>Open Tickets</p>
+                  </div>
+                  <div class="card-body">
+                    <h2>37</h2>
+                    <div class="stats-red">
+                      <i class="fa-solid fa-chevron-up"></i>
+                      <p>24.9%</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="cards">
+                  <div class="card-titles">
+                    <p>In Training</p>
+                  </div>
+                  <div class="card-body">
+                    <h2>56</h2>
+                    <div class="stats-red">
+                      <i class="fa-solid fa-chevron-up"></i>
+                      <p>0.9%</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="cards">
+                  <div class="card-titles">
+                    <p>Resolved</p>
+                  </div>
+                  <div class="card-body">
+                    <h2>324</h2>
+                    <div class="stats">
+                      <i class="fa-solid fa-chevron-up"></i>
+                      <p>0.9%</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="cards">
+                  <div class="card-titles">
+                    <p>Closed</p>
+                  </div>
+                  <div class="card-body">
+                    <h2>324</h2>
+                    <div class="stats-red">
+                      <i class="fa-solid fa-chevron-up"></i>
+                      <p>5.9%</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Body -->
+            <div class="right-body">
+              <div class="right-header">
+                <div class="body-title">
+                  <div class="h1-text">
+                    <h1>Tickets requiring your attention</h1>
+                  </div>
+                  <div class="title-text">
+                    <span class="green dot"></span>
+                    <p>(#12 tickets)</p>
+                  </div>
+                </div>
+                <div class="right-btns">
+                  <button class="btn1">
+                    <i class="fa-solid fa-table-list"></i>
+                    Grid
+                  </button>
+                  <button class="btn2">
+                    <i class="fa-solid fa-list-ul"></i>
+                    List
+                  </button>
+                </div>
+              </div>
+              <!-- Body Contents -->
+              <div class="right-contents">
+                <div class="input-group">
+                  <input type="checkbox" id="new" />
+                  <label for="new">Priority: <span>New (04)</span></label>
+                </div>
+                <div class="new-contents">
+                  <div class="new-left">
+                    <div class="new-input">
+                      <input type="checkbox" id="solar" />
+                      <label for="solar"
+                        >My new solar panel is not working properly</label
+                      >
+                    </div>
+                    <div class="newleft-content">
+                      <div class="number">
+                        <p>#6</p>
+                      </div>
+                      <div class="initials">
+                        <p>C</p>
+                      </div>
+                      <div class="name">
+                        <p>Cole Palmer</p>
+                      </div>
+                      <div class="time">
+                        <p>53 mins ago</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="new-right">
+                    <div class="new-icon">
+                      <i class="fa-solid fa-headset"></i>
+                      <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="priority-list">
+                      <p>New</p>
+                      <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="new-contents">
+                  <div class="new-left">
+                    <div class="new-input">
+                      <input type="checkbox" id="equipment" />
+                      <label for="equipment"
+                        >Equipment is not working properly</label
+                      >
+                    </div>
+                    <div class="newleft-content">
+                      <div class="number">
+                        <p>#11</p>
+                      </div>
+                      <div class="initials">
+                        <p>C</p>
+                      </div>
+                      <div class="name">
+                        <p>Cristiano Ronaldo</p>
+                      </div>
+                      <div class="time">
+                        <p>1 hour ago</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="new-right">
+                    <div class="new-icon">
+                      <i class="fa-solid fa-headset"></i>
+                      <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="priority-list">
+                      <p>New</p>
+                      <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
